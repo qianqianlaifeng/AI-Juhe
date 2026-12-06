@@ -905,7 +905,7 @@ const sites = [
     "image25Status": "confirmed",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-05"
+    "verifiedAt": "2026-12-06"
   },
   {
     "name": "MONA",
