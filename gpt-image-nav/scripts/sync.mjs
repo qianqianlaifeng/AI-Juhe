@@ -92,8 +92,23 @@ if (!process.argv.includes("--no-verify")) {
   }
 }
 
-const existing = new Set(upstream.map(site => normName(site.name)));
-const merged = upstream.concat(extras.filter(site => !existing.has(normName(site.name))));
+// 同名渠道：补充数据覆盖源站（空字符串不覆盖，保留源站 cost25/cost26 等独有字段）；
+// 仅补充渠道独有的条目追加到末尾。这样补充渠道的 sortRank / 描述始终生效。
+const hasValue = value => value !== undefined && value !== null && value !== "";
+const extraByName = new Map(extras.map(site => [normName(site.name), site]));
+const merged = upstream.map(site => {
+  const extra = extraByName.get(normName(site.name));
+  if (!extra) return site;
+  const out = { ...site };
+  for (const [key, value] of Object.entries(extra)) {
+    if (hasValue(value)) out[key] = value;
+  }
+  return out;
+});
+const upstreamNames = new Set(upstream.map(site => normName(site.name)));
+for (const site of extras) {
+  if (!upstreamNames.has(normName(site.name))) merged.push(site);
+}
 const dataJs = `// 数据来源：${SOURCE_URL}\n// 由 scripts/sync.mjs 自动生成，请勿手工修改。\n// 本站补充渠道维护在 data/extra-sites.json。\n\nconst sites = ${JSON.stringify(merged, null, 2)};\n`;
 const hash = createHash("sha256").update(dataJs).digest("hex").slice(0, 8);
 
