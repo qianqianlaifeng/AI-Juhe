@@ -135,7 +135,7 @@ const sites = [
     "sortRank": 7,
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-09"
   },
   {
     "name": "Firefly",
@@ -312,7 +312,7 @@ const sites = [
     "sortRank": 10,
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-09"
   },
   {
     "name": "EaseMate",
@@ -916,7 +916,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-09"
   },
   {
     "name": "新片场",
@@ -936,7 +936,7 @@ const sites = [
     "image25Status": "confirmed",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-09",
     "dailyText": "有限额度"
   },
   {
@@ -957,7 +957,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-09"
   },
   {
     "name": "HiAPI",
@@ -978,7 +978,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-09"
   },
   {
     "name": "OpenArt",
@@ -999,7 +999,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-09"
   },
   {
     "name": "咔作画布",
@@ -1020,7 +1020,7 @@ const sites = [
     "image25Status": "confirmed",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-09"
   },
   {
     "name": "MONA",
@@ -1041,7 +1041,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-09"
   },
   {
     "name": "Duck.ai",
@@ -1062,6 +1062,6 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-09"
   }
 ];
