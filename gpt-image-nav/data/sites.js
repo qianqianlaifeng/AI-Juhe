@@ -135,7 +135,7 @@ const sites = [
     "sortRank": 7,
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-10"
+    "verifiedAt": "2026-12-11"
   },
   {
     "name": "Firefly",
@@ -312,7 +312,7 @@ const sites = [
     "sortRank": 12,
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-10"
+    "verifiedAt": "2026-12-11"
   },
   {
     "name": "EaseMate",
@@ -916,7 +916,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-10"
+    "verifiedAt": "2026-12-11"
   },
   {
     "name": "新片场",
@@ -936,7 +936,7 @@ const sites = [
     "image25Status": "confirmed",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-11",
     "dailyText": "有限额度"
   },
   {
@@ -957,7 +957,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-10"
+    "verifiedAt": "2026-12-11"
   },
   {
     "name": "HiAPI",
@@ -978,7 +978,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-10"
+    "verifiedAt": "2026-12-11"
   },
   {
     "name": "OpenArt",
@@ -999,7 +999,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-10"
+    "verifiedAt": "2026-12-11"
   },
   {
     "name": "咔作画布",
@@ -1020,7 +1020,7 @@ const sites = [
     "image25Status": "confirmed",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-10"
+    "verifiedAt": "2026-12-11"
   },
   {
     "name": "MONA",
@@ -1040,7 +1040,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-11",
     "isOut": true
   },
   {
@@ -1062,7 +1062,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-10"
+    "verifiedAt": "2026-12-11"
   },
   {
     "name": "枫骏 Art Image 2",
@@ -1084,7 +1084,7 @@ const sites = [
     "image25Status": "confirmed",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-10"
+    "verifiedAt": "2026-12-11"
   },
   {
     "name": "Pixolet",
@@ -1105,6 +1105,6 @@ const sites = [
     "image25Status": "confirmed",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-10"
+    "verifiedAt": "2026-12-11"
   }
 ];
