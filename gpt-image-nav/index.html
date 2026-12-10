@@ -508,9 +508,8 @@
     .daily .daily-prefix { margin-right:3px; color:var(--ink-500); font-size:10px; font-weight:700; }
     .quota-unit { color:inherit; font-size:inherit; font-weight:inherit; }
     .muted-dash { color:#c7ced9; }
-    .multi { white-space:pre-line; }
-    tbody td:nth-child(n+3):nth-child(-n+7) .multi { white-space:pre; }
-    tbody td:nth-child(5) .multi, tbody td:nth-child(6) .multi { white-space:pre-wrap; overflow-wrap:anywhere; }
+    .multi { white-space:pre-wrap; overflow-wrap:anywhere; word-break:break-word; }
+    tbody td:nth-child(n+3):nth-child(-n+7) .multi { white-space:pre-wrap; overflow-wrap:anywhere; word-break:break-word; }
     .image25-red { color:#d11f2f; font-weight:800; }
     .text-strong-dark { color:var(--ink-950); font-weight:850; }
     .long-validity { color:#12a150; font-weight:850; }
