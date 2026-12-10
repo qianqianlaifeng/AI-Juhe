@@ -126,8 +126,10 @@ const verifyLabel = latestVerify ? latestVerify.replaceAll("-", ".") : "";
 
 let index = await readFile(INDEX_FILE, "utf8");
 let nextIndex = index.replace(/(data\/sites\.js\?v=)[^"']*/g, `$1${hash}`);
-if (dateText) {
-  nextIndex = nextIndex.replace(/(<div class="date-chip">)[\s\S]*?(<\/div>)/, `$1${dateText}$2`);
+// 日期按北京时间自动更新为当天；说明文字保留首页本地版本（不被源站旧文案覆盖）
+{
+  const todayText = beijingDate().replaceAll("-", ".");
+  nextIndex = nextIndex.replace(/(<div class="date-chip">)\d{4}\.\d{2}\.\d{2}([\s\S]*?<\/div>)/, `$1${todayText}$2`);
 }
 if (verifyLabel) {
   nextIndex = nextIndex.replace(/(<span id="extra-verified">)[\s\S]*?(<\/span>)/, `$1${verifyLabel}$2`);

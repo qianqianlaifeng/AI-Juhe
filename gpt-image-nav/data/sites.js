@@ -1026,8 +1026,7 @@ const sites = [
     "name": "MONA",
     "url": "https://monastudiopro.com/",
     "daily": 0,
-    "dailyText": "无免费",
-    "sortRank": 2,
+    "sortRank": -1,
     "quota": "无免费额度\n需付费使用",
     "validity": "以付费套餐为准",
     "cost": "付费使用\n无免费额度",
@@ -1041,7 +1040,8 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-08",
+    "isOut": true
   },
   {
     "name": "Duck.ai",
