@@ -18,7 +18,7 @@
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "新片场",
@@ -38,7 +38,7 @@
     "image25Status": "confirmed",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-10",
     "dailyText": "有限额度"
   },
   {
@@ -59,7 +59,7 @@
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "Lovart",
@@ -79,7 +79,7 @@
     "cost26": "",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "HiAPI",
@@ -100,7 +100,7 @@
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "MindVideo",
@@ -121,7 +121,7 @@
     "cost26": "",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "OpenArt",
@@ -142,7 +142,7 @@
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "咔作画布",
@@ -163,7 +163,7 @@
     "image25Status": "confirmed",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "MONA",
@@ -183,7 +183,7 @@
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-10",
     "isOut": true
   },
   {
@@ -205,7 +205,7 @@
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "枫骏 Art Image 2",

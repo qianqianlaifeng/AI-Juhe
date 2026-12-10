@@ -117,6 +117,27 @@ const sites = [
     "cost25": "动态分配"
   },
   {
+    "name": "Lovart",
+    "url": "https://www.lovart.ai/",
+    "daily": 6,
+    "quota": "每日登录 80 积分\n约可生 5-6 张",
+    "validity": "每日登录赠送\n当日有效",
+    "cost": "免费积分 0 元\n按张扣积分",
+    "pros": "每日登录送 80 积分\n可生成 5-6 张 Image2\n面向设计的创作平台",
+    "cons": "免费额度有限\n积分消耗以站内为准\n水印与字符限制待实测",
+    "watermark": "—",
+    "chars": "—",
+    "network": "需工具",
+    "cost25": "1K低：3积分\n2K中：12积分\nFlare/Sunburst相同\n",
+    "dailyTrend": "up",
+    "prosGreenText": "Image2.5没有次数限制",
+    "dailyText": "5-6",
+    "sortRank": 7,
+    "isNew": true,
+    "extra": true,
+    "verifiedAt": "2026-12-10"
+  },
+  {
     "name": "Firefly",
     "url": "https://firefly.adobe.com/generate/image",
     "daily": 3,
@@ -272,6 +293,26 @@ const sites = [
     "consRedNotes": [
       "生图质量极不稳定"
     ]
+  },
+  {
+    "name": "MindVideo",
+    "url": "https://mindvideo.ai/",
+    "daily": 0,
+    "quota": "Image2 免费不限量\n需排队等待",
+    "validity": "以站内提示为准",
+    "cost": "免费 0 元\n高峰期需排队",
+    "pros": "Image2 可免费无限使用\n不限张数",
+    "cons": "需要排队，高峰期等待较久\n额度规则以站内为准\n水印与字符限制待实测",
+    "watermark": "—",
+    "chars": "—",
+    "network": "需工具",
+    "cost25": "1K低：2积分\nFlare/Sunburst相同",
+    "dailyText": "不限",
+    "unlimited": true,
+    "sortRank": 12,
+    "isNew": true,
+    "extra": true,
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "EaseMate",
@@ -875,7 +916,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "新片场",
@@ -895,7 +936,7 @@ const sites = [
     "image25Status": "confirmed",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-10",
     "dailyText": "有限额度"
   },
   {
@@ -916,27 +957,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
-  },
-  {
-    "name": "Lovart",
-    "url": "https://www.lovart.ai/",
-    "daily": 6,
-    "dailyText": "5-6",
-    "sortRank": 7,
-    "quota": "每日登录 80 积分\n约可生 5-6 张",
-    "validity": "每日登录赠送\n当日有效",
-    "cost": "免费积分 0 元\n按张扣积分",
-    "pros": "每日登录送 80 积分\n可生成 5-6 张 Image2\n面向设计的创作平台",
-    "cons": "免费额度有限\n积分消耗以站内为准\n水印与字符限制待实测",
-    "watermark": "—",
-    "chars": "—",
-    "network": "需工具",
-    "cost25": "",
-    "cost26": "",
-    "isNew": true,
-    "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "HiAPI",
@@ -957,28 +978,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
-  },
-  {
-    "name": "MindVideo",
-    "url": "https://mindvideo.ai/",
-    "daily": 0,
-    "dailyText": "不限",
-    "unlimited": true,
-    "sortRank": 12,
-    "quota": "Image2 免费不限量\n需排队等待",
-    "validity": "以站内提示为准",
-    "cost": "免费 0 元\n高峰期需排队",
-    "pros": "Image2 可免费无限使用\n不限张数",
-    "cons": "需要排队，高峰期等待较久\n额度规则以站内为准\n水印与字符限制待实测",
-    "watermark": "—",
-    "chars": "—",
-    "network": "需工具",
-    "cost25": "",
-    "cost26": "",
-    "isNew": true,
-    "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "OpenArt",
@@ -999,7 +999,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "咔作画布",
@@ -1020,7 +1020,7 @@ const sites = [
     "image25Status": "confirmed",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "MONA",
@@ -1040,7 +1040,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08",
+    "verifiedAt": "2026-12-10",
     "isOut": true
   },
   {
@@ -1062,7 +1062,7 @@ const sites = [
     "image25Status": "none",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-08"
+    "verifiedAt": "2026-12-10"
   },
   {
     "name": "枫骏 Art Image 2",
