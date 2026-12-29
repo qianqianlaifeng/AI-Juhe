@@ -1020,7 +1020,7 @@ const sites = [
     "image25Status": "confirmed",
     "isNew": true,
     "extra": true,
-    "verifiedAt": "2026-12-28"
+    "verifiedAt": "2026-12-29"
   },
   {
     "name": "MONA",
